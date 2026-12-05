@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI-assisted IT Helpdesk ticket triage demo">
+  <title>HelpDesk AI | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">H</span><span>HelpDesk<span class="brand-accent">AI</span><small>IT SERVICE PORTAL</small></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="raise-ticket.html">Raise Ticket</a>
+      <a href="tickets.html">Tickets</a>
+      <a href="help.html">Help & FAQ</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse-dot"></span> SMART IT SUPPORT</span>
+        <h1>IT issues, sorted.<br><span>Without the wait.</span></h1>
+        <p class="hero-text">Raise a ticket and let our browser-based triage assistant identify the right category, urgency and support team in seconds.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="raise-ticket.html">＋ Raise a ticket</a>
+          <a class="button button-secondary" href="tickets.html">Explore tickets <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="avatar-stack"><i>IT</i><i>AI</i><i>✓</i></span><span>Simple. Fast. Ready to help.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="floating-tag tag-top"><span class="tag-icon green">✓</span> Triage complete</div>
+        <div class="dashboard-preview">
+          <div class="preview-head"><div><span class="tiny-label">TICKET OVERVIEW</span><h3>Issue analysis</h3></div><span class="status-pill">● Live demo</span></div>
+          <div class="preview-ticket"><span class="ticket-icon">✉</span><div><strong>Email access issue</strong><small>Submitted just now · #HD-1042</small></div><span class="priority-badge p2">P2</span></div>
+          <div class="preview-result"><div><span class="tiny-label">DETECTED CATEGORY</span><strong>Login / Account</strong></div><div class="result-divider"></div><div><span class="tiny-label">ASSIGNED TEAM</span><strong>Identity & Access Team</strong></div></div>
+          <div class="preview-progress"><span>AI triage confidence</span><strong>Rules matched</strong><div class="progress-track"><i></i></div></div>
+        </div>
+        <div class="floating-tag tag-bottom"><span class="tag-icon blue">⚡</span> Instant classification</div>
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      </div>
+    </section>
+
+    <section class="stats-strip container">
+      <div><strong id="stat-total">10+</strong><span>Sample tickets</span></div>
+      <div><strong>6</strong><span>Support categories</span></div>
+      <div><strong>4</strong><span>Priority levels</span></div>
+      <div><strong>100%</strong><span>Browser-based</span></div>
+    </section>
+
+    <section class="section container">
+      <div class="section-heading"><div><span class="eyebrow">HOW IT WORKS</span><h2>Support made simple</h2></div><p>Three quick steps from issue to action.</p></div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><div class="step-icon purple">✎</div><h3>Describe your issue</h3><p>Tell us what happened in plain language. No technical wording needed.</p></article>
+        <article class="step-card"><span class="step-number">02</span><div class="step-icon cyan">⌕</div><h3>Smart triage</h3><p>Keyword rules identify the category, priority and team that can help.</p></article>
+        <article class="step-card"><span class="step-number">03</span><div class="step-icon orange">✓</div><h3>Get the next step</h3><p>See a suggested first reply and track your ticket in the ticket list.</p></article>
+      </div>
+    </section>
+
+    <section class="cta-band container"><div><span class="eyebrow">NEED A HAND?</span><h2>Let's get your issue moving.</h2><p>Submit a ticket and receive an instant triage result.</p></div><a class="button button-light" href="raise-ticket.html">Start a ticket <span>→</span></a></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">H</span><span>HelpDesk<span class="brand-accent">AI</span><small>IT SERVICE PORTAL</small></span></a><span>© 2026 HelpDesk AI · Front-end demo</span><span>Built with HTML, CSS & JavaScript</span></div></footer>
+</body>
+</html>

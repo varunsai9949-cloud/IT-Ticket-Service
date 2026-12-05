@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>HelpDesk AI | Help & FAQ</title><link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">H</span><span>HelpDesk<span class="brand-accent">AI</span><small>IT SERVICE PORTAL</small></span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="main-nav"><a href="index.html">Home</a><a href="raise-ticket.html">Raise Ticket</a><a href="tickets.html">Tickets</a><a class="active" href="help.html">Help & FAQ</a><button class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button></nav></header>
+<main class="page-main container">
+  <div class="page-heading"><div><span class="eyebrow">WE'RE HERE TO HELP</span><h1>Help & FAQ</h1><p>Learn how ticket triage works and what to expect.</p></div><div class="heading-art">?</div></div>
+  <section class="help-layout"><div class="panel faq-panel"><span class="eyebrow">COMMON QUESTIONS</span><h2>Frequently asked questions</h2>
+    <details open><summary>What does the triage assistant do?</summary><p>It checks the ticket description for predefined keywords and selects a category, priority, support team and suggested first response. It is a rule-based demonstration, not a machine-learning system.</p></details>
+    <details><summary>How is the ticket category selected?</summary><p>The app checks categories in the required order: Security, Login / Account, Hardware / Laptop, Software Access / Installation, Network / Internet / VPN, Email / Collaboration, then Other. The first matching category wins.</p></details>
+    <details><summary>How is priority decided?</summary><p>Priority keywords are checked from P1 to P4. The first matching level is selected. If no priority keyword matches, the ticket receives P3 · Medium.</p></details>
+    <details><summary>Where can I see the tickets I submitted?</summary><p>Open the Tickets page. Your new ticket is stored in this browser's localStorage and appears alongside the sample tickets.</p></details>
+    <details><summary>Does this website send my ticket to a real support team?</summary><p>No. This is a front-end hackathon demo. It does not use a backend, database, API or real notification system.</p></details>
+    <details><summary>Will my tickets appear on another device?</summary><p>No. localStorage is specific to the browser and device where the ticket was submitted. Clearing browser data may remove saved tickets.</p></details>
+  </div>
+  <aside class="help-aside"><div class="info-card"><div class="info-icon">☏</div><h3>Need to report an issue?</h3><p>Start a new ticket and get an instant triage result.</p><a class="button button-primary full-button" href="raise-ticket.html">Raise a ticket →</a></div><div class="tip-card"><strong>Priority guide</strong><div class="priority-guide"><span class="priority-badge p1">P1</span> Critical incident</div><div class="priority-guide"><span class="priority-badge p2">P2</span> High impact</div><div class="priority-guide"><span class="priority-badge p3">P3</span> Medium impact</div><div class="priority-guide"><span class="priority-badge p4">P4</span> Low impact / request</div></div></aside>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><span>© 2026 HelpDesk AI</span><span>Clear answers. Better support.</span></div></footer>
+</body></html>
